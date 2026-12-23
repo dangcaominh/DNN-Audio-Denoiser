@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_awgn_scale_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_awgn_scale" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="1,333,265.223 ns"></ZoomStartTime>
+      <ZoomEndTime time="1,333,513.824 ns"></ZoomEndTime>
+      <Cursor1Time time="1,333,306.656 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="202"></NameColumnWidth>
+      <ValueColumnWidth column_width="104"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="18" />
+   <wvobject fp_name="/tb_awgn_scale/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_awgn_scale/areset_n" type="logic">
+      <obj_property name="ElementShortName">areset_n</obj_property>
+      <obj_property name="ObjectShortName">areset_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_awgn_scale/enable" type="logic">
+      <obj_property name="ElementShortName">enable</obj_property>
+      <obj_property name="ObjectShortName">enable</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_awgn_scale/sigma" type="array">
+      <obj_property name="ElementShortName">sigma[15:0]</obj_property>
+      <obj_property name="ObjectShortName">sigma[15:0]</obj_property>
+      <obj_property name="Radix">REALRADIX</obj_property>
+      <obj_property name="radix_realType">UNSIGNEDFIXEDPOINTRADIX</obj_property>
+      <obj_property name="radix_fractionWidth">14</obj_property>
+      <obj_property name="radix_otherWidth">0</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_awgn_scale/noise_output" type="array">
+      <obj_property name="ElementShortName">noise_output[15:0]</obj_property>
+      <obj_property name="ObjectShortName">noise_output[15:0]</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+      <obj_property name="Radix">REALRADIX</obj_property>
+      <obj_property name="radix_realType">SIGNEDFIXEDPOINTRADIX</obj_property>
+      <obj_property name="radix_fractionWidth">15</obj_property>
+      <obj_property name="radix_otherWidth">0</obj_property>
+      <obj_property name="AnalogYRangeType">ANALOG_YRANGETYPE_AUTO</obj_property>
+      <obj_property name="AnalogYRangeMin">0.000000</obj_property>
+      <obj_property name="AnalogYRRangeMax">0.000000</obj_property>
+      <obj_property name="AnalogInterpolation">ANALOG_INTERPOLATION_LINEAR</obj_property>
+      <obj_property name="AnalogOffscale">ANALOG_OFFSCALE_HIDE</obj_property>
+      <obj_property name="AnalogHorizLine">0.000000</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_awgn_scale/ready" type="logic">
+      <obj_property name="ElementShortName">ready</obj_property>
+      <obj_property name="ObjectShortName">ready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_awgn_scale/sent" type="array">
+      <obj_property name="ElementShortName">sent[31:0]</obj_property>
+      <obj_property name="ObjectShortName">sent[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_awgn_scale/got" type="array">
+      <obj_property name="ElementShortName">got[31:0]</obj_property>
+      <obj_property name="ObjectShortName">got[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_awgn_scale/neg" type="array">
+      <obj_property name="ElementShortName">neg[31:0]</obj_property>
+      <obj_property name="ObjectShortName">neg[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_awgn_scale/tail" type="array">
+      <obj_property name="ElementShortName">tail[31:0]</obj_property>
+      <obj_property name="ObjectShortName">tail[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_awgn_scale/s1" type="other">
+      <obj_property name="ElementShortName">s1</obj_property>
+      <obj_property name="ObjectShortName">s1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_awgn_scale/s2" type="other">
+      <obj_property name="ElementShortName">s2</obj_property>
+      <obj_property name="ObjectShortName">s2</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_awgn_scale/s4" type="other">
+      <obj_property name="ElementShortName">s4</obj_property>
+      <obj_property name="ObjectShortName">s4</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_awgn_scale/lag" type="other">
+      <obj_property name="ElementShortName">lag</obj_property>
+      <obj_property name="ObjectShortName">lag</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_awgn_scale/prev" type="other">
+      <obj_property name="ElementShortName">prev</obj_property>
+      <obj_property name="ObjectShortName">prev</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_awgn_scale/x" type="other">
+      <obj_property name="ElementShortName">x</obj_property>
+      <obj_property name="ObjectShortName">x</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_awgn_scale/mean" type="other">
+      <obj_property name="ElementShortName">mean</obj_property>
+      <obj_property name="ObjectShortName">mean</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_awgn_scale/std" type="other">
+      <obj_property name="ElementShortName">std</obj_property>
+      <obj_property name="ObjectShortName">std</obj_property>
+   </wvobject>
+</wave_config>

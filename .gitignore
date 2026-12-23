@@ -1,0 +1,29 @@
+# Vivado generated files
+.Xil/
+*.jou
+*.log
+*.pb
+*.dcp
+*.bit
+*.bin
+*.bmm
+*.hwdef
+*.ltx
+*.rpx
+*.runs/
+*.cache/
+*.sim/
+*.hw/
+*.gen/
+*.ioplanning/
+*.ip_user_files/
+*.backup/
+*.str
+
+# Copilot/modernization runtime
+.github/modernize/.runtime/
+**/.github/modernize/.runtime/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
