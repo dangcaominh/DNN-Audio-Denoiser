@@ -1,29 +1,43 @@
 {
    "ActiveEmotionalView":"Default View",
-   "Default View_ScaleFactor":"0.789744",
-   "Default View_TopLeft":"-262,-1",
+   "Default View_ScaleFactor":"0.768447",
+   "Default View_TopLeft":"10,3",
    "ExpandedHierarchyInLayout":"",
-   "guistr":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:21.0
+   "guistr":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:21.0 threadsafe
 #  -string -flagsOSRD
-preplace port diff_clock_rtl_0 -pg 1 -lvl 0 -x -120 -y -30 -defaultsOSRD
-preplace inst zynq_ultra_ps_e_0 -pg 1 -lvl 3 -x 810 -y 100 -defaultsOSRD
-preplace inst awgn_scale_0 -pg 1 -lvl 5 -x 1530 -y 130 -defaultsOSRD
-preplace inst vio_0 -pg 1 -lvl 4 -x 1260 -y 140 -defaultsOSRD
-preplace inst ila_0 -pg 1 -lvl 6 -x 1770 -y 120 -defaultsOSRD
-preplace inst clk_wiz_0 -pg 1 -lvl 2 -x 370 -y -130 -defaultsOSRD
-preplace netloc awgn_scale_0_noise_output 1 5 1 N 120
-preplace netloc awgn_scale_0_ready 1 5 1 N 140
-preplace netloc vio_0_probe_out0 1 4 1 1360 120n
-preplace netloc vio_0_probe_out1 1 4 1 N 140
-preplace netloc vio_0_probe_out2 1 4 1 1380 120n
-preplace netloc clk_wiz_0_clk_out1 1 2 4 NJ -130 1160 60 1370 220 1680
-preplace netloc zynq_ultra_ps_e_0_pl_resetn0 1 1 3 260 -200 NJ -200 1140
-preplace netloc diff_clock_rtl_0_1 1 0 2 NJ -30 100J
-levelinfo -pg 1 -120 80 370 810 1260 1530 1770 1860
-pagesize -pg 1 -db -bbox -sgen -270 -230 1860 320
+preplace inst zynq_ultra_ps_e_0 -pg 1 -lvl 3 -x 1020 -y 900 -defaultsOSRD
+preplace inst awgn_scale_0 -pg 1 -lvl 5 -x 1880 -y 230 -defaultsOSRD
+preplace inst vio_0 -pg 1 -lvl 4 -x 1540 -y 70 -defaultsOSRD
+preplace inst ila_0 -pg 1 -lvl 4 -x 1540 -y 240 -defaultsOSRD
+preplace inst axi_dma_0 -pg 1 -lvl 5 -x 1880 -y 470 -defaultsOSRD
+preplace inst smartconnect_0 -pg 1 -lvl 2 -x 540 -y 690 -defaultsOSRD
+preplace inst smartconnect_1 -pg 1 -lvl 4 -x 1540 -y 870 -defaultsOSRD
+preplace inst c_addsub_0 -pg 1 -lvl 3 -x 1020 -y 690 -defaultsOSRD
+preplace inst axis_pcm_bridge_0 -pg 1 -lvl 4 -x 1540 -y 450 -defaultsOSRD
+preplace inst rst_ps8_0_149M -pg 1 -lvl 1 -x 200 -y 750 -defaultsOSRD
+preplace netloc awgn_scale_0_noise_output 1 2 4 670 290 1350 140 NJ 140 2050
+preplace netloc awgn_scale_0_ready 1 3 3 1400 340 NJ 340 2050
+preplace netloc vio_0_probe_out0 1 4 1 1720 60n
+preplace netloc vio_0_probe_out1 1 4 1 1710 80n
+preplace netloc zynq_ultra_ps_e_0_pl_clk0 1 0 5 20 640 390 780 680 780 1360 570 1690
+preplace netloc axis_pcm_bridge_0_pcm 1 2 3 680 550 1390 550 1680
+preplace netloc axis_pcm_bridge_0_add_ce 1 2 3 690 560 NJ 560 1670
+preplace netloc c_addsub_0_S 1 3 1 1370 260n
+preplace netloc zynq_ultra_ps_e_0_pl_resetn0 1 0 4 30 650 370J 1010 NJ 1010 1350
+preplace netloc rst_ps8_0_149M_peripheral_aresetn 1 1 4 NJ 790 NJ 790 1380 580 1700
+preplace netloc proc_sys_reset_0_interconnect_aresetn 1 1 3 380 1020 NJ 1020 1410
+preplace netloc smartconnect_0_M00_AXI 1 2 1 670 690n
+preplace netloc axi_dma_0_M_AXI_MM2S 1 1 5 400 590 NJ 590 NJ 590 NJ 590 2060
+preplace netloc zynq_ultra_ps_e_0_M_AXI_HPM0_FPD 1 3 1 N 850
+preplace netloc smartconnect_1_M00_AXI 1 4 1 1720 420n
+preplace netloc axi_dma_0_M_AXI_S2MM 1 1 5 410 600 NJ 600 NJ 600 NJ 600 2050
+preplace netloc axis_pcm_bridge_0_m_axis 1 4 1 1680 420n
+preplace netloc axi_dma_0_M_AXIS_MM2S 1 3 3 1410 350 NJ 350 2040
+levelinfo -pg 1 0 200 540 1020 1540 1880 2080
+pagesize -pg 1 -db -bbox -sgen 0 0 2080 1030
 "
 }
 {
-   "da_board_cnt":"4",
-   "da_clkrst_cnt":"2"
+   "da_board_cnt":"5",
+   "da_clkrst_cnt":"5"
 }
