@@ -15,7 +15,7 @@ module axis_pcm_bridge (
     output wire        add_ce,
     input  wire [16:0] sum,
     // về DMA S2MM
-    output wire [15:0] m_axis_tdata,
+    output reg  [15:0] m_axis_tdata,
     output reg         m_axis_tvalid,
     output reg         m_axis_tlast,
     output wire [1:0]  m_axis_tkeep,
@@ -23,6 +23,7 @@ module axis_pcm_bridge (
 );
     wire adv  = m_axis_tready | ~m_axis_tvalid;
     wire take = s_axis_tvalid & s_axis_tready;
+    wire [15:0] noisy_pcm;
 
     assign s_axis_tready = adv & noise_ready;
     assign noise_enable  = 1'b1;
@@ -30,17 +31,20 @@ module axis_pcm_bridge (
     assign add_ce        = adv;
     assign m_axis_tkeep  = 2'b11;
 
-    // bão hòa 17 bit về 16 bit
-    assign m_axis_tdata = (sum[16] == sum[15]) ? sum[15:0] :
-                          sum[16] ? 16'h8000 : 16'h7FFF;
+    assign noisy_pcm = (sum[16] == sum[15]) ? sum[15:0] :
+                       sum[16] ? 16'h8000 : 16'h7FFF;
 
     always @(posedge aclk) begin
         if (!aresetn) begin
             m_axis_tvalid <= 1'b0;
             m_axis_tlast  <= 1'b0;
+            m_axis_tdata  <= 16'b0;
         end else if (adv) begin
-            m_axis_tvalid <= take;          // trễ 1 nhịp, khớp IP cộng
-            m_axis_tlast  <= s_axis_tlast;
+            m_axis_tvalid <= take;
+            if (take) begin
+                m_axis_tdata <= noisy_pcm;
+                m_axis_tlast <= s_axis_tlast;
+            end
         end
     end
 endmodule

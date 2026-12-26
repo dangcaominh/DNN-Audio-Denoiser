@@ -65,13 +65,13 @@
     <Option Name="WTVcsLaunchSim" Val="0"/>
     <Option Name="WTRivieraLaunchSim" Val="0"/>
     <Option Name="WTActivehdlLaunchSim" Val="0"/>
-    <Option Name="WTXSimExportSim" Val="1"/>
-    <Option Name="WTModelSimExportSim" Val="1"/>
-    <Option Name="WTQuestaExportSim" Val="1"/>
+    <Option Name="WTXSimExportSim" Val="3"/>
+    <Option Name="WTModelSimExportSim" Val="3"/>
+    <Option Name="WTQuestaExportSim" Val="3"/>
     <Option Name="WTIesExportSim" Val="0"/>
     <Option Name="WTVcsExportSim" Val="0"/>
-    <Option Name="WTRivieraExportSim" Val="1"/>
-    <Option Name="WTActivehdlExportSim" Val="1"/>
+    <Option Name="WTRivieraExportSim" Val="3"/>
+    <Option Name="WTActivehdlExportSim" Val="3"/>
     <Option Name="GenerateIPUpgradeLog" Val="TRUE"/>
     <Option Name="XSimRadix" Val="hex"/>
     <Option Name="XSimTimeUnit" Val="ns"/>
@@ -124,6 +124,76 @@
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
+      <File Path="$PSRCDIR/sources_1/new/fft512_axis.sv">
+        <FileInfo>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="implementation"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/new/stft_512_backend.sv">
+        <FileInfo>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="implementation"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/new/axis_stft_512.v">
+        <FileInfo>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="implementation"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/new/spectral_feature_extract.sv">
+        <FileInfo>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="implementation"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/new/axis_spectral_features.v">
+        <FileInfo>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="implementation"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/new/dnn_spectral_mask.sv">
+        <FileInfo>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="implementation"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/new/axis_dnn_spectral_mask.v">
+        <FileInfo>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="implementation"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/new/axis_spectral_mask.v">
+        <FileInfo>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="implementation"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/new/istft_512_backend.sv">
+        <FileInfo>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="implementation"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/new/axis_istft_512.v">
+        <FileInfo>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="implementation"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
       <File Path="$PSRCDIR/sources_1/bd/Puzhi_Audio_Processing/Puzhi_Audio_Processing.bd">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
@@ -142,27 +212,65 @@
         <CompFileExtendedInfo CompFileName="Puzhi_Audio_Processing.bd" FileRelPathName="ip/Puzhi_Audio_Processing_c_addsub_0_0/Puzhi_Audio_Processing_c_addsub_0_0.xci">
           <Proxy FileSetName="Puzhi_Audio_Processing_c_addsub_0_0"/>
         </CompFileExtendedInfo>
+        <CompFileExtendedInfo CompFileName="Puzhi_Audio_Processing.bd" FileRelPathName="ip/Puzhi_Audio_Processing_dnn_spectral_mask_0_0/Puzhi_Audio_Processing_dnn_spectral_mask_0_0.xci">
+          <Proxy FileSetName="Puzhi_Audio_Processing_dnn_spectral_mask_0_0"/>
+        </CompFileExtendedInfo>
         <CompFileExtendedInfo CompFileName="Puzhi_Audio_Processing.bd" FileRelPathName="ip/Puzhi_Audio_Processing_ila_0_0/Puzhi_Audio_Processing_ila_0_0.xci">
           <Proxy FileSetName="Puzhi_Audio_Processing_ila_0_0"/>
+        </CompFileExtendedInfo>
+        <CompFileExtendedInfo CompFileName="Puzhi_Audio_Processing.bd" FileRelPathName="ip/Puzhi_Audio_Processing_istft_512_0_0/Puzhi_Audio_Processing_istft_512_0_0.xci">
+          <Proxy FileSetName="Puzhi_Audio_Processing_istft_512_0_0"/>
         </CompFileExtendedInfo>
         <CompFileExtendedInfo CompFileName="Puzhi_Audio_Processing.bd" FileRelPathName="ip/Puzhi_Audio_Processing_rst_ps8_0_149M_0/Puzhi_Audio_Processing_rst_ps8_0_149M_0.xci">
           <Proxy FileSetName="Puzhi_Audio_Processing_rst_ps8_0_149M_0"/>
         </CompFileExtendedInfo>
-        <CompFileExtendedInfo CompFileName="Puzhi_Audio_Processing.bd" FileRelPathName="ip/Puzhi_Audio_Processing_smartconnect_0_0/Puzhi_Audio_Processing_smartconnect_0_0.xci">
-          <Proxy FileSetName="Puzhi_Audio_Processing_smartconnect_0_0"/>
+        <CompFileExtendedInfo CompFileName="Puzhi_Audio_Processing.bd" FileRelPathName="ip/Puzhi_Audio_Processing_spectral_features_0_0/Puzhi_Audio_Processing_spectral_features_0_0.xci">
+          <Proxy FileSetName="Puzhi_Audio_Processing_spectral_features_0_0"/>
         </CompFileExtendedInfo>
-        <CompFileExtendedInfo CompFileName="Puzhi_Audio_Processing.bd" FileRelPathName="ip/Puzhi_Audio_Processing_smartconnect_1_0/Puzhi_Audio_Processing_smartconnect_1_0.xci">
-          <Proxy FileSetName="Puzhi_Audio_Processing_smartconnect_1_0"/>
+        <CompFileExtendedInfo CompFileName="Puzhi_Audio_Processing.bd" FileRelPathName="ip/Puzhi_Audio_Processing_spectral_mask_0_0/Puzhi_Audio_Processing_spectral_mask_0_0.xci">
+          <Proxy FileSetName="Puzhi_Audio_Processing_spectral_mask_0_0"/>
+        </CompFileExtendedInfo>
+        <CompFileExtendedInfo CompFileName="Puzhi_Audio_Processing.bd" FileRelPathName="ip/Puzhi_Audio_Processing_stft_512_0_0/Puzhi_Audio_Processing_stft_512_0_0.xci">
+          <Proxy FileSetName="Puzhi_Audio_Processing_stft_512_0_0"/>
         </CompFileExtendedInfo>
         <CompFileExtendedInfo CompFileName="Puzhi_Audio_Processing.bd" FileRelPathName="ip/Puzhi_Audio_Processing_vio_0_0/Puzhi_Audio_Processing_vio_0_0.xci">
           <Proxy FileSetName="Puzhi_Audio_Processing_vio_0_0"/>
         </CompFileExtendedInfo>
-        <CompFileExtendedInfo CompFileName="Puzhi_Audio_Processing.bd" FileRelPathName="ip/Puzhi_Audio_Processing_zynq_ultra_ps_e_0_0/Puzhi_Audio_Processing_zynq_ultra_ps_e_0_0.xci">
-          <Proxy FileSetName="Puzhi_Audio_Processing_zynq_ultra_ps_e_0_0"/>
-        </CompFileExtendedInfo>
       </File>
       <File Path="$PGENDIR/sources_1/bd/Puzhi_Audio_Processing/hdl/Puzhi_Audio_Processing_wrapper.v">
         <FileInfo>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="implementation"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/new/adaptive_wiener_filter.sv">
+        <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="implementation"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/new/dnn_wiener_parameter.sv">
+        <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="implementation"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/new/q15_ratio.sv">
+        <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="implementation"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/new/axis_wiener_filter.v">
+        <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
           <Attr Name="UsedIn" Val="simulation"/>
@@ -175,6 +283,56 @@
         </FileInfo>
       </File>
       <File Path="$PSRCDIR/sources_1/new/cos_lut.mem">
+        <FileInfo>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PGENDIR/sources_1/bd/Puzhi_Audio_Processing/ip/Puzhi_Audio_Processing_axis_wiener_filter_0_0/synth/Puzhi_Audio_Processing_axis_wiener_filter_0_0.v">
+        <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="implementation"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/new/fft512_twiddle.mem">
+        <FileInfo>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/new/sqrt_hann_512.mem">
+        <FileInfo>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/new/dnn_w0.mem">
+        <FileInfo>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/new/dnn_w1.mem">
+        <FileInfo>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/new/dnn_b0.mem">
+        <FileInfo>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/new/dnn_wo.mem">
+        <FileInfo>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/new/dnn_bo.mem">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="simulation"/>
@@ -207,8 +365,56 @@
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
+      <File Path="$PSRCDIR/sim_1/new/tb_dnn_wiener_parameter.sv">
+        <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sim_1/new/tb_adaptive_wiener_filter.sv">
+        <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sim_1/new/tb_axis_wiener_filter.sv">
+        <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sim_1/new/tb_axis_pcm_bridge.sv">
+        <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
       <File Path="$PPRDIR/tb_awgn_scale_behav.wcfg">
         <FileInfo>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sim_1/new/tb_fft512_roundtrip.sv">
+        <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="implementation"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sim_1/new/tb_spectral_dnn.sv">
+        <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="implementation"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sim_1/new/tb_spectral_pipeline.sv">
+        <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="implementation"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
@@ -246,12 +452,6 @@
         <Option Name="TopAutoSet" Val="TRUE"/>
       </Config>
     </FileSet>
-    <FileSet Name="Puzhi_Audio_Processing_zynq_ultra_ps_e_0_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/Puzhi_Audio_Processing_zynq_ultra_ps_e_0_0" RelGenDir="$PGENDIR/Puzhi_Audio_Processing_zynq_ultra_ps_e_0_0">
-      <Config>
-        <Option Name="TopModule" Val="Puzhi_Audio_Processing_zynq_ultra_ps_e_0_0"/>
-        <Option Name="UseBlackboxStub" Val="1"/>
-      </Config>
-    </FileSet>
     <FileSet Name="Puzhi_Audio_Processing_ila_0_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/Puzhi_Audio_Processing_ila_0_0" RelGenDir="$PGENDIR/Puzhi_Audio_Processing_ila_0_0">
       <Config>
         <Option Name="TopModule" Val="Puzhi_Audio_Processing_ila_0_0"/>
@@ -282,27 +482,45 @@
         <Option Name="UseBlackboxStub" Val="1"/>
       </Config>
     </FileSet>
-    <FileSet Name="Puzhi_Audio_Processing_axis_pcm_bridge_0_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/Puzhi_Audio_Processing_axis_pcm_bridge_0_0" RelGenDir="$PGENDIR/Puzhi_Audio_Processing_axis_pcm_bridge_0_0">
-      <Config>
-        <Option Name="TopModule" Val="Puzhi_Audio_Processing_axis_pcm_bridge_0_0"/>
-        <Option Name="UseBlackboxStub" Val="1"/>
-      </Config>
-    </FileSet>
     <FileSet Name="Puzhi_Audio_Processing_c_addsub_0_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/Puzhi_Audio_Processing_c_addsub_0_0" RelGenDir="$PGENDIR/Puzhi_Audio_Processing_c_addsub_0_0">
       <Config>
         <Option Name="TopModule" Val="Puzhi_Audio_Processing_c_addsub_0_0"/>
         <Option Name="UseBlackboxStub" Val="1"/>
       </Config>
     </FileSet>
-    <FileSet Name="Puzhi_Audio_Processing_smartconnect_1_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/Puzhi_Audio_Processing_smartconnect_1_0" RelGenDir="$PGENDIR/Puzhi_Audio_Processing_smartconnect_1_0">
+    <FileSet Name="Puzhi_Audio_Processing_axis_pcm_bridge_0_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/Puzhi_Audio_Processing_axis_pcm_bridge_0_0" RelGenDir="$PGENDIR/Puzhi_Audio_Processing_axis_pcm_bridge_0_0">
       <Config>
-        <Option Name="TopModule" Val="Puzhi_Audio_Processing_smartconnect_1_0"/>
+        <Option Name="TopModule" Val="Puzhi_Audio_Processing_axis_pcm_bridge_0_0"/>
         <Option Name="UseBlackboxStub" Val="1"/>
       </Config>
     </FileSet>
-    <FileSet Name="Puzhi_Audio_Processing_smartconnect_0_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/Puzhi_Audio_Processing_smartconnect_0_0" RelGenDir="$PGENDIR/Puzhi_Audio_Processing_smartconnect_0_0">
+    <FileSet Name="Puzhi_Audio_Processing_stft_512_0_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/Puzhi_Audio_Processing_stft_512_0_0" RelGenDir="$PGENDIR/Puzhi_Audio_Processing_stft_512_0_0">
       <Config>
-        <Option Name="TopModule" Val="Puzhi_Audio_Processing_smartconnect_0_0"/>
+        <Option Name="TopModule" Val="Puzhi_Audio_Processing_stft_512_0_0"/>
+        <Option Name="UseBlackboxStub" Val="1"/>
+      </Config>
+    </FileSet>
+    <FileSet Name="Puzhi_Audio_Processing_spectral_features_0_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/Puzhi_Audio_Processing_spectral_features_0_0" RelGenDir="$PGENDIR/Puzhi_Audio_Processing_spectral_features_0_0">
+      <Config>
+        <Option Name="TopModule" Val="Puzhi_Audio_Processing_spectral_features_0_0"/>
+        <Option Name="UseBlackboxStub" Val="1"/>
+      </Config>
+    </FileSet>
+    <FileSet Name="Puzhi_Audio_Processing_dnn_spectral_mask_0_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/Puzhi_Audio_Processing_dnn_spectral_mask_0_0" RelGenDir="$PGENDIR/Puzhi_Audio_Processing_dnn_spectral_mask_0_0">
+      <Config>
+        <Option Name="TopModule" Val="Puzhi_Audio_Processing_dnn_spectral_mask_0_0"/>
+        <Option Name="UseBlackboxStub" Val="1"/>
+      </Config>
+    </FileSet>
+    <FileSet Name="Puzhi_Audio_Processing_istft_512_0_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/Puzhi_Audio_Processing_istft_512_0_0" RelGenDir="$PGENDIR/Puzhi_Audio_Processing_istft_512_0_0">
+      <Config>
+        <Option Name="TopModule" Val="Puzhi_Audio_Processing_istft_512_0_0"/>
+        <Option Name="UseBlackboxStub" Val="1"/>
+      </Config>
+    </FileSet>
+    <FileSet Name="Puzhi_Audio_Processing_spectral_mask_0_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/Puzhi_Audio_Processing_spectral_mask_0_0" RelGenDir="$PGENDIR/Puzhi_Audio_Processing_spectral_mask_0_0">
+      <Config>
+        <Option Name="TopModule" Val="Puzhi_Audio_Processing_spectral_mask_0_0"/>
         <Option Name="UseBlackboxStub" Val="1"/>
       </Config>
     </FileSet>
@@ -327,16 +545,6 @@
   </Simulators>
   <Runs Version="1" Minor="22">
     <Run Id="synth_1" Type="Ft3:Synth" SrcSet="sources_1" Part="xczu2cg-sfvc784-2-i" ConstrsSet="constrs_1" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="true" IncrementalCheckpoint="$PSRCDIR/utils_1/imports/synth_1/awgn_scale.dcp" WriteIncrSynthDcp="false" State="current" Dir="$PRUNDIR/synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/synth_1" ParallelReportGen="true">
-      <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025"/>
-        <Step Id="synth_design"/>
-      </Strategy>
-      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
-      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2025"/>
-      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
-      <RQSFiles/>
-    </Run>
-    <Run Id="Puzhi_Audio_Processing_zynq_ultra_ps_e_0_0_synth_1" Type="Ft3:Synth" SrcSet="Puzhi_Audio_Processing_zynq_ultra_ps_e_0_0" Part="xczu2cg-sfvc784-2-i" ConstrsSet="Puzhi_Audio_Processing_zynq_ultra_ps_e_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/Puzhi_Audio_Processing_zynq_ultra_ps_e_0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/Puzhi_Audio_Processing_zynq_ultra_ps_e_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/Puzhi_Audio_Processing_zynq_ultra_ps_e_0_0_synth_1" ParallelReportGen="true">
       <Strategy Version="1" Minor="2">
         <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025"/>
         <Step Id="synth_design"/>
@@ -378,9 +586,7 @@
     </Run>
     <Run Id="Puzhi_Audio_Processing_axi_dma_0_0_synth_1" Type="Ft3:Synth" SrcSet="Puzhi_Audio_Processing_axi_dma_0_0" Part="xczu2cg-sfvc784-2-i" ConstrsSet="Puzhi_Audio_Processing_axi_dma_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/Puzhi_Audio_Processing_axi_dma_0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/Puzhi_Audio_Processing_axi_dma_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/Puzhi_Audio_Processing_axi_dma_0_0_synth_1" ParallelReportGen="true">
       <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025">
-          <Desc>Vivado Synthesis Defaults</Desc>
-        </StratHandle>
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025"/>
         <Step Id="synth_design"/>
       </Strategy>
       <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
@@ -390,21 +596,7 @@
     </Run>
     <Run Id="Puzhi_Audio_Processing_rst_ps8_0_149M_0_synth_1" Type="Ft3:Synth" SrcSet="Puzhi_Audio_Processing_rst_ps8_0_149M_0" Part="xczu2cg-sfvc784-2-i" ConstrsSet="Puzhi_Audio_Processing_rst_ps8_0_149M_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/Puzhi_Audio_Processing_rst_ps8_0_149M_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/Puzhi_Audio_Processing_rst_ps8_0_149M_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/Puzhi_Audio_Processing_rst_ps8_0_149M_0_synth_1" ParallelReportGen="true">
       <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025">
-          <Desc>Vivado Synthesis Defaults</Desc>
-        </StratHandle>
-        <Step Id="synth_design"/>
-      </Strategy>
-      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
-      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2025"/>
-      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
-      <RQSFiles/>
-    </Run>
-    <Run Id="Puzhi_Audio_Processing_axis_pcm_bridge_0_0_synth_1" Type="Ft3:Synth" SrcSet="Puzhi_Audio_Processing_axis_pcm_bridge_0_0" Part="xczu2cg-sfvc784-2-i" ConstrsSet="Puzhi_Audio_Processing_axis_pcm_bridge_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/Puzhi_Audio_Processing_axis_pcm_bridge_0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/Puzhi_Audio_Processing_axis_pcm_bridge_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/Puzhi_Audio_Processing_axis_pcm_bridge_0_0_synth_1" ParallelReportGen="true">
-      <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025">
-          <Desc>Vivado Synthesis Defaults</Desc>
-        </StratHandle>
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025"/>
         <Step Id="synth_design"/>
       </Strategy>
       <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
@@ -414,9 +606,7 @@
     </Run>
     <Run Id="Puzhi_Audio_Processing_c_addsub_0_0_synth_1" Type="Ft3:Synth" SrcSet="Puzhi_Audio_Processing_c_addsub_0_0" Part="xczu2cg-sfvc784-2-i" ConstrsSet="Puzhi_Audio_Processing_c_addsub_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/Puzhi_Audio_Processing_c_addsub_0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/Puzhi_Audio_Processing_c_addsub_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/Puzhi_Audio_Processing_c_addsub_0_0_synth_1" ParallelReportGen="true">
       <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025">
-          <Desc>Vivado Synthesis Defaults</Desc>
-        </StratHandle>
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025"/>
         <Step Id="synth_design"/>
       </Strategy>
       <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
@@ -424,11 +614,9 @@
       <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
       <RQSFiles/>
     </Run>
-    <Run Id="Puzhi_Audio_Processing_smartconnect_1_0_synth_1" Type="Ft3:Synth" SrcSet="Puzhi_Audio_Processing_smartconnect_1_0" Part="xczu2cg-sfvc784-2-i" ConstrsSet="Puzhi_Audio_Processing_smartconnect_1_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/Puzhi_Audio_Processing_smartconnect_1_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/Puzhi_Audio_Processing_smartconnect_1_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/Puzhi_Audio_Processing_smartconnect_1_0_synth_1" ParallelReportGen="true">
+    <Run Id="Puzhi_Audio_Processing_axis_pcm_bridge_0_0_synth_1" Type="Ft3:Synth" SrcSet="Puzhi_Audio_Processing_axis_pcm_bridge_0_0" Part="xczu2cg-sfvc784-2-i" ConstrsSet="Puzhi_Audio_Processing_axis_pcm_bridge_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/Puzhi_Audio_Processing_axis_pcm_bridge_0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/Puzhi_Audio_Processing_axis_pcm_bridge_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/Puzhi_Audio_Processing_axis_pcm_bridge_0_0_synth_1" ParallelReportGen="true">
       <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025">
-          <Desc>Vivado Synthesis Defaults</Desc>
-        </StratHandle>
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025"/>
         <Step Id="synth_design"/>
       </Strategy>
       <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
@@ -436,7 +624,47 @@
       <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
       <RQSFiles/>
     </Run>
-    <Run Id="Puzhi_Audio_Processing_smartconnect_0_0_synth_1" Type="Ft3:Synth" SrcSet="Puzhi_Audio_Processing_smartconnect_0_0" Part="xczu2cg-sfvc784-2-i" ConstrsSet="Puzhi_Audio_Processing_smartconnect_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/Puzhi_Audio_Processing_smartconnect_0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/Puzhi_Audio_Processing_smartconnect_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/Puzhi_Audio_Processing_smartconnect_0_0_synth_1" ParallelReportGen="true">
+    <Run Id="Puzhi_Audio_Processing_stft_512_0_0_synth_1" Type="Ft3:Synth" SrcSet="Puzhi_Audio_Processing_stft_512_0_0" Part="xczu2cg-sfvc784-2-i" ConstrsSet="Puzhi_Audio_Processing_stft_512_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/Puzhi_Audio_Processing_stft_512_0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/Puzhi_Audio_Processing_stft_512_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/Puzhi_Audio_Processing_stft_512_0_0_synth_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025"/>
+        <Step Id="synth_design"/>
+      </Strategy>
+      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
+      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="Puzhi_Audio_Processing_spectral_features_0_0_synth_1" Type="Ft3:Synth" SrcSet="Puzhi_Audio_Processing_spectral_features_0_0" Part="xczu2cg-sfvc784-2-i" ConstrsSet="Puzhi_Audio_Processing_spectral_features_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/Puzhi_Audio_Processing_spectral_features_0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/Puzhi_Audio_Processing_spectral_features_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/Puzhi_Audio_Processing_spectral_features_0_0_synth_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025"/>
+        <Step Id="synth_design"/>
+      </Strategy>
+      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
+      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="Puzhi_Audio_Processing_dnn_spectral_mask_0_0_synth_1" Type="Ft3:Synth" SrcSet="Puzhi_Audio_Processing_dnn_spectral_mask_0_0" Part="xczu2cg-sfvc784-2-i" ConstrsSet="Puzhi_Audio_Processing_dnn_spectral_mask_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/Puzhi_Audio_Processing_dnn_spectral_mask_0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/Puzhi_Audio_Processing_dnn_spectral_mask_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/Puzhi_Audio_Processing_dnn_spectral_mask_0_0_synth_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025"/>
+        <Step Id="synth_design"/>
+      </Strategy>
+      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
+      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="Puzhi_Audio_Processing_istft_512_0_0_synth_1" Type="Ft3:Synth" SrcSet="Puzhi_Audio_Processing_istft_512_0_0" Part="xczu2cg-sfvc784-2-i" ConstrsSet="Puzhi_Audio_Processing_istft_512_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/Puzhi_Audio_Processing_istft_512_0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/Puzhi_Audio_Processing_istft_512_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/Puzhi_Audio_Processing_istft_512_0_0_synth_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025"/>
+        <Step Id="synth_design"/>
+      </Strategy>
+      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
+      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="Puzhi_Audio_Processing_spectral_mask_0_0_synth_1" Type="Ft3:Synth" SrcSet="Puzhi_Audio_Processing_spectral_mask_0_0" Part="xczu2cg-sfvc784-2-i" ConstrsSet="Puzhi_Audio_Processing_spectral_mask_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/Puzhi_Audio_Processing_spectral_mask_0_0_synth_1" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/Puzhi_Audio_Processing_spectral_mask_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/Puzhi_Audio_Processing_spectral_mask_0_0_synth_1" ParallelReportGen="true">
       <Strategy Version="1" Minor="2">
         <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025">
           <Desc>Vivado Synthesis Defaults</Desc>
@@ -462,23 +690,6 @@
         <Step Id="write_bitstream"/>
       </Strategy>
       <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
-      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
-      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
-      <RQSFiles/>
-    </Run>
-    <Run Id="Puzhi_Audio_Processing_zynq_ultra_ps_e_0_0_impl_1" Type="Ft2:EntireDesign" Part="xczu2cg-sfvc784-2-i" ConstrsSet="Puzhi_Audio_Processing_zynq_ultra_ps_e_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="Puzhi_Audio_Processing_zynq_ultra_ps_e_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/Puzhi_Audio_Processing_zynq_ultra_ps_e_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/Puzhi_Audio_Processing_zynq_ultra_ps_e_0_0_impl_1" ParallelReportGen="true">
-      <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025"/>
-        <Step Id="init_design"/>
-        <Step Id="opt_design"/>
-        <Step Id="power_opt_design"/>
-        <Step Id="place_design"/>
-        <Step Id="post_place_power_opt_design"/>
-        <Step Id="phys_opt_design"/>
-        <Step Id="route_design"/>
-        <Step Id="post_route_phys_opt_design"/>
-        <Step Id="write_bitstream"/>
-      </Strategy>
       <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
       <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
       <RQSFiles/>
@@ -536,9 +747,7 @@
     </Run>
     <Run Id="Puzhi_Audio_Processing_axi_dma_0_0_impl_1" Type="Ft2:EntireDesign" Part="xczu2cg-sfvc784-2-i" ConstrsSet="Puzhi_Audio_Processing_axi_dma_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="Puzhi_Audio_Processing_axi_dma_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/Puzhi_Audio_Processing_axi_dma_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/Puzhi_Audio_Processing_axi_dma_0_0_impl_1" ParallelReportGen="true">
       <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025">
-          <Desc>Default settings for Implementation.</Desc>
-        </StratHandle>
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025"/>
         <Step Id="init_design"/>
         <Step Id="opt_design"/>
         <Step Id="power_opt_design"/>
@@ -555,28 +764,7 @@
     </Run>
     <Run Id="Puzhi_Audio_Processing_rst_ps8_0_149M_0_impl_1" Type="Ft2:EntireDesign" Part="xczu2cg-sfvc784-2-i" ConstrsSet="Puzhi_Audio_Processing_rst_ps8_0_149M_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="Puzhi_Audio_Processing_rst_ps8_0_149M_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/Puzhi_Audio_Processing_rst_ps8_0_149M_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/Puzhi_Audio_Processing_rst_ps8_0_149M_0_impl_1" ParallelReportGen="true">
       <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025">
-          <Desc>Default settings for Implementation.</Desc>
-        </StratHandle>
-        <Step Id="init_design"/>
-        <Step Id="opt_design"/>
-        <Step Id="power_opt_design"/>
-        <Step Id="place_design"/>
-        <Step Id="post_place_power_opt_design"/>
-        <Step Id="phys_opt_design"/>
-        <Step Id="route_design"/>
-        <Step Id="post_route_phys_opt_design"/>
-        <Step Id="write_bitstream"/>
-      </Strategy>
-      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
-      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
-      <RQSFiles/>
-    </Run>
-    <Run Id="Puzhi_Audio_Processing_axis_pcm_bridge_0_0_impl_1" Type="Ft2:EntireDesign" Part="xczu2cg-sfvc784-2-i" ConstrsSet="Puzhi_Audio_Processing_axis_pcm_bridge_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="Puzhi_Audio_Processing_axis_pcm_bridge_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/Puzhi_Audio_Processing_axis_pcm_bridge_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/Puzhi_Audio_Processing_axis_pcm_bridge_0_0_impl_1" ParallelReportGen="true">
-      <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025">
-          <Desc>Default settings for Implementation.</Desc>
-        </StratHandle>
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025"/>
         <Step Id="init_design"/>
         <Step Id="opt_design"/>
         <Step Id="power_opt_design"/>
@@ -593,9 +781,7 @@
     </Run>
     <Run Id="Puzhi_Audio_Processing_c_addsub_0_0_impl_1" Type="Ft2:EntireDesign" Part="xczu2cg-sfvc784-2-i" ConstrsSet="Puzhi_Audio_Processing_c_addsub_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="Puzhi_Audio_Processing_c_addsub_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/Puzhi_Audio_Processing_c_addsub_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/Puzhi_Audio_Processing_c_addsub_0_0_impl_1" ParallelReportGen="true">
       <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025">
-          <Desc>Default settings for Implementation.</Desc>
-        </StratHandle>
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025"/>
         <Step Id="init_design"/>
         <Step Id="opt_design"/>
         <Step Id="power_opt_design"/>
@@ -610,11 +796,9 @@
       <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
       <RQSFiles/>
     </Run>
-    <Run Id="Puzhi_Audio_Processing_smartconnect_1_0_impl_1" Type="Ft2:EntireDesign" Part="xczu2cg-sfvc784-2-i" ConstrsSet="Puzhi_Audio_Processing_smartconnect_1_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="Puzhi_Audio_Processing_smartconnect_1_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/Puzhi_Audio_Processing_smartconnect_1_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/Puzhi_Audio_Processing_smartconnect_1_0_impl_1" ParallelReportGen="true">
+    <Run Id="Puzhi_Audio_Processing_axis_pcm_bridge_0_0_impl_1" Type="Ft2:EntireDesign" Part="xczu2cg-sfvc784-2-i" ConstrsSet="Puzhi_Audio_Processing_axis_pcm_bridge_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="Puzhi_Audio_Processing_axis_pcm_bridge_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/Puzhi_Audio_Processing_axis_pcm_bridge_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/Puzhi_Audio_Processing_axis_pcm_bridge_0_0_impl_1" ParallelReportGen="true">
       <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025">
-          <Desc>Default settings for Implementation.</Desc>
-        </StratHandle>
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025"/>
         <Step Id="init_design"/>
         <Step Id="opt_design"/>
         <Step Id="power_opt_design"/>
@@ -629,7 +813,75 @@
       <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
       <RQSFiles/>
     </Run>
-    <Run Id="Puzhi_Audio_Processing_smartconnect_0_0_impl_1" Type="Ft2:EntireDesign" Part="xczu2cg-sfvc784-2-i" ConstrsSet="Puzhi_Audio_Processing_smartconnect_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="Puzhi_Audio_Processing_smartconnect_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/Puzhi_Audio_Processing_smartconnect_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/Puzhi_Audio_Processing_smartconnect_0_0_impl_1" ParallelReportGen="true">
+    <Run Id="Puzhi_Audio_Processing_stft_512_0_0_impl_1" Type="Ft2:EntireDesign" Part="xczu2cg-sfvc784-2-i" ConstrsSet="Puzhi_Audio_Processing_stft_512_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="Puzhi_Audio_Processing_stft_512_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/Puzhi_Audio_Processing_stft_512_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/Puzhi_Audio_Processing_stft_512_0_0_impl_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025"/>
+        <Step Id="init_design"/>
+        <Step Id="opt_design"/>
+        <Step Id="power_opt_design"/>
+        <Step Id="place_design"/>
+        <Step Id="post_place_power_opt_design"/>
+        <Step Id="phys_opt_design"/>
+        <Step Id="route_design"/>
+        <Step Id="post_route_phys_opt_design"/>
+        <Step Id="write_bitstream"/>
+      </Strategy>
+      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="Puzhi_Audio_Processing_spectral_features_0_0_impl_1" Type="Ft2:EntireDesign" Part="xczu2cg-sfvc784-2-i" ConstrsSet="Puzhi_Audio_Processing_spectral_features_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="Puzhi_Audio_Processing_spectral_features_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/Puzhi_Audio_Processing_spectral_features_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/Puzhi_Audio_Processing_spectral_features_0_0_impl_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025"/>
+        <Step Id="init_design"/>
+        <Step Id="opt_design"/>
+        <Step Id="power_opt_design"/>
+        <Step Id="place_design"/>
+        <Step Id="post_place_power_opt_design"/>
+        <Step Id="phys_opt_design"/>
+        <Step Id="route_design"/>
+        <Step Id="post_route_phys_opt_design"/>
+        <Step Id="write_bitstream"/>
+      </Strategy>
+      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="Puzhi_Audio_Processing_dnn_spectral_mask_0_0_impl_1" Type="Ft2:EntireDesign" Part="xczu2cg-sfvc784-2-i" ConstrsSet="Puzhi_Audio_Processing_dnn_spectral_mask_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="Puzhi_Audio_Processing_dnn_spectral_mask_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/Puzhi_Audio_Processing_dnn_spectral_mask_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/Puzhi_Audio_Processing_dnn_spectral_mask_0_0_impl_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025"/>
+        <Step Id="init_design"/>
+        <Step Id="opt_design"/>
+        <Step Id="power_opt_design"/>
+        <Step Id="place_design"/>
+        <Step Id="post_place_power_opt_design"/>
+        <Step Id="phys_opt_design"/>
+        <Step Id="route_design"/>
+        <Step Id="post_route_phys_opt_design"/>
+        <Step Id="write_bitstream"/>
+      </Strategy>
+      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="Puzhi_Audio_Processing_istft_512_0_0_impl_1" Type="Ft2:EntireDesign" Part="xczu2cg-sfvc784-2-i" ConstrsSet="Puzhi_Audio_Processing_istft_512_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="Puzhi_Audio_Processing_istft_512_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/Puzhi_Audio_Processing_istft_512_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/Puzhi_Audio_Processing_istft_512_0_0_impl_1" ParallelReportGen="true">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025"/>
+        <Step Id="init_design"/>
+        <Step Id="opt_design"/>
+        <Step Id="power_opt_design"/>
+        <Step Id="place_design"/>
+        <Step Id="post_place_power_opt_design"/>
+        <Step Id="phys_opt_design"/>
+        <Step Id="route_design"/>
+        <Step Id="post_route_phys_opt_design"/>
+        <Step Id="write_bitstream"/>
+      </Strategy>
+      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2025"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="Puzhi_Audio_Processing_spectral_mask_0_0_impl_1" Type="Ft2:EntireDesign" Part="xczu2cg-sfvc784-2-i" ConstrsSet="Puzhi_Audio_Processing_spectral_mask_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="Puzhi_Audio_Processing_spectral_mask_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/Puzhi_Audio_Processing_spectral_mask_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/Puzhi_Audio_Processing_spectral_mask_0_0_impl_1" ParallelReportGen="true">
       <Strategy Version="1" Minor="2">
         <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025">
           <Desc>Default settings for Implementation.</Desc>

@@ -1,5 +1,3 @@
-set_property PACKAGE_PIN L3 [get_ports diff_clock_rtl_0_clk_p]
-set_property IOSTANDARD DIFF_HSTL_I_18 [get_ports diff_clock_rtl_0_clk_p]
 set_property C_CLK_INPUT_FREQ_HZ 300000000 [get_debug_cores dbg_hub]
 set_property C_ENABLE_CLK_DIVIDER false [get_debug_cores dbg_hub]
 set_property C_USER_SCAN_CHAIN 1 [get_debug_cores dbg_hub]
