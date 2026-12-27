@@ -873,22 +873,85 @@
         "has_run_ip_tcl": "true",
         "parameters": {
           "C_DATA_DEPTH": {
-            "value": "8192"
+            "value": "16384"
           },
           "C_MONITOR_TYPE": {
             "value": "Native"
           },
           "C_NUM_OF_PROBES": {
-            "value": "4"
+            "value": "24"
           },
           "C_PROBE0_WIDTH": {
             "value": "16"
           },
+          "C_PROBE10_WIDTH": {
+            "value": "1"
+          },
+          "C_PROBE11_WIDTH": {
+            "value": "1"
+          },
+          "C_PROBE12_WIDTH": {
+            "value": "1"
+          },
+          "C_PROBE13_WIDTH": {
+            "value": "1"
+          },
+          "C_PROBE14_WIDTH": {
+            "value": "1"
+          },
+          "C_PROBE15_WIDTH": {
+            "value": "1"
+          },
+          "C_PROBE16_WIDTH": {
+            "value": "1"
+          },
+          "C_PROBE17_WIDTH": {
+            "value": "1"
+          },
+          "C_PROBE18_WIDTH": {
+            "value": "1"
+          },
+          "C_PROBE19_WIDTH": {
+            "value": "1"
+          },
+          "C_PROBE1_WIDTH": {
+            "value": "32"
+          },
+          "C_PROBE20_WIDTH": {
+            "value": "1"
+          },
+          "C_PROBE21_WIDTH": {
+            "value": "1"
+          },
+          "C_PROBE22_WIDTH": {
+            "value": "1"
+          },
+          "C_PROBE23_WIDTH": {
+            "value": "1"
+          },
           "C_PROBE2_WIDTH": {
-            "value": "17"
+            "value": "48"
           },
           "C_PROBE3_WIDTH": {
+            "value": "48"
+          },
+          "C_PROBE4_WIDTH": {
+            "value": "32"
+          },
+          "C_PROBE5_WIDTH": {
             "value": "16"
+          },
+          "C_PROBE6_WIDTH": {
+            "value": "1"
+          },
+          "C_PROBE7_WIDTH": {
+            "value": "1"
+          },
+          "C_PROBE8_WIDTH": {
+            "value": "1"
+          },
+          "C_PROBE9_WIDTH": {
+            "value": "1"
           },
           "C_TRIGIN_EN": {
             "value": "false"
@@ -1382,6 +1445,20 @@
                 "value_src": "ip_prop"
               }
             }
+          },
+          "trace_data": {
+            "direction": "O",
+            "left": "15",
+            "right": "0"
+          },
+          "trace_valid": {
+            "direction": "O"
+          },
+          "trace_ready": {
+            "direction": "O"
+          },
+          "trace_last": {
+            "direction": "O"
           }
         }
       },
@@ -1573,6 +1650,20 @@
                 "value_src": "constant"
               }
             }
+          },
+          "trace_data": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "trace_valid": {
+            "direction": "O"
+          },
+          "trace_ready": {
+            "direction": "O"
+          },
+          "trace_last": {
+            "direction": "O"
           }
         }
       },
@@ -1756,6 +1847,20 @@
                 "value_src": "constant"
               }
             }
+          },
+          "trace_data": {
+            "direction": "O",
+            "left": "47",
+            "right": "0"
+          },
+          "trace_valid": {
+            "direction": "O"
+          },
+          "trace_ready": {
+            "direction": "O"
+          },
+          "trace_last": {
+            "direction": "O"
           }
         }
       },
@@ -1939,6 +2044,20 @@
                 "value_src": "constant"
               }
             }
+          },
+          "trace_data": {
+            "direction": "O",
+            "left": "47",
+            "right": "0"
+          },
+          "trace_valid": {
+            "direction": "O"
+          },
+          "trace_ready": {
+            "direction": "O"
+          },
+          "trace_last": {
+            "direction": "O"
           }
         }
       },
@@ -2122,6 +2241,20 @@
                 "value_src": "constant"
               }
             }
+          },
+          "trace_data": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "trace_valid": {
+            "direction": "O"
+          },
+          "trace_ready": {
+            "direction": "O"
+          },
+          "trace_last": {
+            "direction": "O"
           }
         }
       },
@@ -2305,6 +2438,20 @@
                 "value_src": "constant"
               }
             }
+          },
+          "trace_data": {
+            "direction": "O",
+            "left": "15",
+            "right": "0"
+          },
+          "trace_valid": {
+            "direction": "O"
+          },
+          "trace_ready": {
+            "direction": "O"
+          },
+          "trace_last": {
+            "direction": "O"
           }
         }
       }
@@ -2387,14 +2534,12 @@
       "awgn_scale_0_noise_output": {
         "ports": [
           "awgn_scale_0/noise_output",
-          "ila_0/probe0",
           "c_addsub_0/B"
         ]
       },
       "awgn_scale_0_ready": {
         "ports": [
           "awgn_scale_0/ready",
-          "ila_0/probe1",
           "axis_pcm_bridge_0/noise_ready"
         ]
       },
@@ -2407,15 +2552,85 @@
       "axis_pcm_bridge_0_pcm": {
         "ports": [
           "axis_pcm_bridge_0/pcm",
-          "c_addsub_0/A",
-          "ila_0/probe3"
+          "c_addsub_0/A"
+        ]
+      },
+      "axis_pcm_bridge_0_trace_data": {
+        "ports": [
+          "axis_pcm_bridge_0/trace_data",
+          "ila_0/probe0"
+        ]
+      },
+      "axis_pcm_bridge_0_trace_last": {
+        "ports": [
+          "axis_pcm_bridge_0/trace_last",
+          "ila_0/probe8"
+        ]
+      },
+      "axis_pcm_bridge_0_trace_ready": {
+        "ports": [
+          "axis_pcm_bridge_0/trace_ready",
+          "ila_0/probe7"
+        ]
+      },
+      "axis_pcm_bridge_0_trace_valid": {
+        "ports": [
+          "axis_pcm_bridge_0/trace_valid",
+          "ila_0/probe6"
         ]
       },
       "c_addsub_0_S": {
         "ports": [
           "c_addsub_0/S",
-          "ila_0/probe2",
           "axis_pcm_bridge_0/sum"
+        ]
+      },
+      "dnn_spectral_mask_0_trace_data": {
+        "ports": [
+          "dnn_spectral_mask_0/trace_data",
+          "ila_0/probe3"
+        ]
+      },
+      "dnn_spectral_mask_0_trace_last": {
+        "ports": [
+          "dnn_spectral_mask_0/trace_last",
+          "ila_0/probe17"
+        ]
+      },
+      "dnn_spectral_mask_0_trace_ready": {
+        "ports": [
+          "dnn_spectral_mask_0/trace_ready",
+          "ila_0/probe16"
+        ]
+      },
+      "dnn_spectral_mask_0_trace_valid": {
+        "ports": [
+          "dnn_spectral_mask_0/trace_valid",
+          "ila_0/probe15"
+        ]
+      },
+      "istft_512_0_trace_data": {
+        "ports": [
+          "istft_512_0/trace_data",
+          "ila_0/probe5"
+        ]
+      },
+      "istft_512_0_trace_last": {
+        "ports": [
+          "istft_512_0/trace_last",
+          "ila_0/probe23"
+        ]
+      },
+      "istft_512_0_trace_ready": {
+        "ports": [
+          "istft_512_0/trace_ready",
+          "ila_0/probe22"
+        ]
+      },
+      "istft_512_0_trace_valid": {
+        "ports": [
+          "istft_512_0/trace_valid",
+          "ila_0/probe21"
         ]
       },
       "proc_sys_reset_0_interconnect_aresetn": {
@@ -2431,11 +2646,83 @@
           "axi_dma_0/axi_resetn",
           "awgn_scale_0/areset_n",
           "axis_pcm_bridge_0/aresetn",
-          "stft_512_0/aresetn",
-          "spectral_features_0/aresetn",
           "dnn_spectral_mask_0/aresetn",
           "istft_512_0/aresetn",
-          "spectral_mask_0/aresetn"
+          "spectral_features_0/aresetn",
+          "spectral_mask_0/aresetn",
+          "stft_512_0/aresetn"
+        ]
+      },
+      "spectral_features_0_trace_data": {
+        "ports": [
+          "spectral_features_0/trace_data",
+          "ila_0/probe2"
+        ]
+      },
+      "spectral_features_0_trace_last": {
+        "ports": [
+          "spectral_features_0/trace_last",
+          "ila_0/probe14"
+        ]
+      },
+      "spectral_features_0_trace_ready": {
+        "ports": [
+          "spectral_features_0/trace_ready",
+          "ila_0/probe13"
+        ]
+      },
+      "spectral_features_0_trace_valid": {
+        "ports": [
+          "spectral_features_0/trace_valid",
+          "ila_0/probe12"
+        ]
+      },
+      "spectral_mask_0_trace_data": {
+        "ports": [
+          "spectral_mask_0/trace_data",
+          "ila_0/probe4"
+        ]
+      },
+      "spectral_mask_0_trace_last": {
+        "ports": [
+          "spectral_mask_0/trace_last",
+          "ila_0/probe20"
+        ]
+      },
+      "spectral_mask_0_trace_ready": {
+        "ports": [
+          "spectral_mask_0/trace_ready",
+          "ila_0/probe19"
+        ]
+      },
+      "spectral_mask_0_trace_valid": {
+        "ports": [
+          "spectral_mask_0/trace_valid",
+          "ila_0/probe18"
+        ]
+      },
+      "stft_512_0_trace_data": {
+        "ports": [
+          "stft_512_0/trace_data",
+          "ila_0/probe1"
+        ]
+      },
+      "stft_512_0_trace_last": {
+        "ports": [
+          "stft_512_0/trace_last",
+          "ila_0/probe11"
+        ]
+      },
+      "stft_512_0_trace_ready": {
+        "ports": [
+          "stft_512_0/trace_ready",
+          "ila_0/probe10"
+        ]
+      },
+      "stft_512_0_trace_valid": {
+        "ports": [
+          "stft_512_0/trace_valid",
+          "ila_0/probe9"
         ]
       },
       "vio_0_probe_out0": {
@@ -2465,11 +2752,11 @@
           "smartconnect_1/aclk",
           "axi_dma_0/m_axi_mm2s_aclk",
           "axis_pcm_bridge_0/aclk",
-          "stft_512_0/aclk",
-          "spectral_features_0/aclk",
           "dnn_spectral_mask_0/aclk",
           "istft_512_0/aclk",
-          "spectral_mask_0/aclk"
+          "spectral_features_0/aclk",
+          "spectral_mask_0/aclk",
+          "stft_512_0/aclk"
         ]
       },
       "zynq_ultra_ps_e_0_pl_resetn0": {

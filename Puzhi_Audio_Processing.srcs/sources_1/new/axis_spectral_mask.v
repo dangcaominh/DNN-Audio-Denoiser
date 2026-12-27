@@ -8,7 +8,11 @@ module axis_spectral_mask (
     output reg  [31:0] m_axis_tdata,
     output reg         m_axis_tvalid,
     output reg         m_axis_tlast,
-    input  wire        m_axis_tready
+    input  wire        m_axis_tready,
+    output wire [31:0] trace_data,
+    output wire        trace_valid,
+    output wire        trace_ready,
+    output wire        trace_last
 );
     wire advance = m_axis_tready || !m_axis_tvalid;
     wire sample_take = s_axis_tvalid && s_axis_tready;
@@ -21,6 +25,10 @@ module axis_spectral_mask (
     wire signed [32:0] imag_scaled = $signed({{1{imag_product[31]}}, imag_product}) >>> 15;
 
     assign s_axis_tready = advance;
+    assign trace_data = m_axis_tdata;
+    assign trace_valid = m_axis_tvalid;
+    assign trace_ready = m_axis_tready;
+    assign trace_last = m_axis_tlast;
 
     always @(posedge aclk) begin
         if (!aresetn) begin

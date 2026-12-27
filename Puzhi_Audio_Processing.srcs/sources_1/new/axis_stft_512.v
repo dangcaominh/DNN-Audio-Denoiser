@@ -8,7 +8,11 @@ module axis_stft_512 (
     output wire [31:0] m_axis_tdata,
     output wire        m_axis_tvalid,
     output wire        m_axis_tlast,
-    input  wire        m_axis_tready
+    input  wire        m_axis_tready,
+    output wire [31:0] trace_data,
+    output wire        trace_valid,
+    output wire        trace_ready,
+    output wire        trace_last
 );
     stft_512_backend u_stft_512_backend (
         .clk             (aclk),
@@ -22,4 +26,8 @@ module axis_stft_512 (
         .m_axis_tlast    (m_axis_tlast),
         .m_axis_tready   (m_axis_tready)
     );
+    assign trace_data = m_axis_tdata;
+    assign trace_valid = m_axis_tvalid;
+    assign trace_ready = m_axis_tready;
+    assign trace_last = m_axis_tlast;
 endmodule
