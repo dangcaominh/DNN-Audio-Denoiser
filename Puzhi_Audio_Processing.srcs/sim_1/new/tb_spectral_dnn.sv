@@ -71,7 +71,7 @@ module tb_spectral_dnn;
         @(negedge clk);
         if (masked_valid)
             $fatal(1, "spectral output valid did not clear after transfer");
-        $display("PASS: feature/DNN weight fallback/mask AXI flow");
+        $display("PASS: feature/DNN weight/mask AXI flow");
         $finish;
     end
 

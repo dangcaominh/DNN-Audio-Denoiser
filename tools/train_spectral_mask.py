@@ -207,6 +207,11 @@ def write_mem(path: Path, values: np.ndarray, width: int, signed: bool) -> None:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--clean-dir", type=Path, required=True, help="Directory of clean 16-bit WAV files")
+    parser.add_argument(
+        "--validation-dir",
+        type=Path,
+        help="Separate clean WAV directory for held-out validation",
+    )
     parser.add_argument("--output-dir", type=Path, default=Path(__file__).resolve().parents[1] / "Puzhi_Audio_Processing.srcs" / "sources_1" / "new")
     parser.add_argument("--examples-per-file", type=int, default=8)
     parser.add_argument("--validation-examples-per-file", type=int, default=2)
@@ -228,6 +233,9 @@ def main() -> None:
     clean_files = sorted(args.clean_dir.rglob("*.wav"))
     if not clean_files:
         parser.error(f"No WAV files found under {args.clean_dir}")
+    validation_files = sorted((args.validation_dir or args.clean_dir).rglob("*.wav"))
+    if not validation_files:
+        parser.error(f"No WAV files found under {args.validation_dir}")
     x, y = make_training_data(
         clean_files,
         args.examples_per_file,
@@ -235,14 +243,17 @@ def main() -> None:
         np.random.default_rng(args.seed),
     )
     validation_x, validation_y = make_training_data(
-        clean_files,
+        validation_files,
         args.validation_examples_per_file,
         args.max_seconds_per_example,
         np.random.default_rng(args.seed + 1),
     )
     if x.shape[0] == 0:
         parser.error("The WAV files did not contain any complete 512-sample frame")
-    print(f"training bins: {x.shape[0]:,}; clean WAV files: {len(clean_files)}")
+    print(
+        f"training bins: {x.shape[0]:,}; clean WAV files: {len(clean_files)}; "
+        f"validation WAV files: {len(validation_files)}"
+    )
 
     w1, b1, w2, b2, loss = train(
         x, y, args.epochs, args.batch_size, args.learning_rate, args.seed
